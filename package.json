@@ -1,6 +1,6 @@
 {
-  "name": "rox-checks",
-  "version": "1.0.3",
+  "name": "roxvalidator",
+  "version": "1.0.6",
   "description": "Lightweight universal data validation library",
   "license": "ISC",
   "author": "rohitkrsh99 <rohitplaysg123@gmail.com>",
