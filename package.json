@@ -1,0 +1,21 @@
+{
+  "name": "rox-checks",
+  "version": "1.0.3",
+  "description": "Lightweight universal data validation library",
+  "license": "ISC",
+  "author": "rohitkrsh99 <rohitplaysg123@gmail.com>",
+  "type": "module",
+  "main": "index.js",
+  "keywords": ["validation", "data-validation", "nodejs", "javascript", "validatex", "schema-validator"],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rohitkrsh99/validatex.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rohitkrsh99/validatex/issues"
+  },
+  "homepage": "https://github.com/rohitkrsh99/validatex#readme"
+}
